@@ -8,7 +8,7 @@
     "Thermomix",
     "ouni Vanill"
   ],
-  "beschreibung": "Déi selwecht Wäffelcher wéi am traditionelle Rezept, mee den Deeg gëtt am Thermomix gemaach. Gebak gëtt wéi ëmmer am Eisen.",
+  "beschreibung": "Déi selwecht Wäffelcher wéi am traditionelle Rezept, mee den Deeg gëtt am Thermomix gemaach. Gebak ginn se wéi ëmmer am Eisen.",
   "zutaten": [
     {
       "gruppe": "Gëtt ca. 16 Wäffelcher",
@@ -68,21 +68,21 @@
     }
   ],
   "schritte": [
-    "De Botter a Stécker an d'Dëppe ginn a schmëlzen: {zait} / 60 °C / Stuf 2. Ëmschëdden an e bëssen ofkille loossen.",
-    "D'Eeër an den Zocker an d'Dëppe ginn a vermëschen: 30 Sekonnen / Stuf 4.",
-    "De Botter bäiginn an ënnerréieren: 20 Sekonnen / Stuf 3.",
-    "D'Miel an d'Salz bäiginn: 20 Sekonnen / Stuf 4. De Rescht vum Rand no ënnen drécken an nach eng Kéier 10 Sekonnen / Stuf 4.",
-    "Den Deeg an eng Schossel ëmschëdden an 30 Minutte bei Zëmmertemperatur raschte loossen.",
-    "D'Eise virhëtzen a mat Botter aschmieren.",
-    "Ee vollen Téiläffel Deeg an d'Mëtt ginn an d'Eisen zoumaachen.",
-    "Goldgiel baken an ëfters nokucken, well d'Dauer vum Eisen ofhänkt.",
-    "All Wäffelchen direkt mat enger Forschett oprullen, soulaang et nach waarm ass.",
-    "Komplett ofkille loossen."
+    "De Botter a Stécker an d'Dëppe maachen a schmëlzen: {zait} / 60 °C / Stuf 2. An eng Schossel ëmschëdden an e bëssen ofkille loossen.",
+    "D'Eeër an den Zocker an d'Dëppe maachen a verréieren: 30 Sekonnen / Stuf 4.",
+    "De geschmoltene Botter derbäimaachen a verréieren: 20 Sekonnen / Stuf 3.",
+    "D'Miel an d'Salz derbäimaachen a verréieren: 20 Sekonnen / Stuf 4. Den Deeg vum Rand no ënnen drécken an nach eng Kéier 10 Sekonnen / Stuf 4 réieren.",
+    "Den Deeg an eng Schossel ëmschëdden an 30 Minutte bei Zëmmertemperatur roue loossen.",
+    "D'Eise virhëtzen a mat Botter afetten.",
+    "E vollen Téiläffel Deeg an d'Mëtt maachen an d'Eisen zoumaachen.",
+    "Goldgiel baken an ëfters nokucken: wéi laang et dauert, hänkt vum Eisen of.",
+    "All Wäffelchen direkt mat enger Forschett oprullen, esoulaang se nach waarm ass.",
+    "D'Wäffelcher komplett ofkille loossen."
   ],
   "tipps": [
-    "D'Astellunge fir den Thermomix sinn aus dem traditionelle Rezept ëmgerechent an nach net getest. W.e.g. no der éischter Kéier eng Notiz derbäisetzen.",
-    "Fir d'Wäffelcher brauch een e ronnt Eise fir dënn Wäffelcher. E belscht Eise mat déiwe Lächer geet net.",
-    "An enger Dous hale se bis zu enger Woch.",
+    "D'Astellunge fir den Thermomix sinn nach net getest. Schreif no der éischter Kéier wannechgelift eng Notiz, wéi et geklappt huet.",
+    "Et brauch een e ronnt Eise fir dënn Wäffelcher. En Eise fir Eisekuche mat déiwe Lächer geet net.",
+    "An enger Dous hale se sech bis zu enger Woch.",
     "Pro Ee rechent een 42,5 g Zocker, 42,5 g Botter an 42,5 g Miel. Dat gëtt ongeféier 8 Wäffelcher."
   ],
   "quelle": "https://anneskitchen.lu/recipes/traditional-waffelcher/",

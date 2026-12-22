@@ -1,0 +1,72 @@
+{
+  "titel": "Traditionell Wäffelcher",
+  "autor": "Guy",
+  "kategorie": "Kuch & Gebäck",
+  "tags": [
+    "lëtzebuergesch",
+    "Wäffelcher",
+    "ouni Vanill"
+  ],
+  "beschreibung": "Dënn, knuspreg Wäffelcher mat vill Botter, déi waarm opgerullt ginn. D'Quantitéite stinn hei fir 2, 4, 6 an 8 Eeër.",
+  "zutaten": [
+    {
+      "gruppe": "Mat 2 Eeër: ca. 16 Wäffelcher",
+      "liste": [
+        "2 Eeër",
+        "85 g Zocker",
+        "85 g Botter",
+        "85 g Miel",
+        "1 Pris Salz"
+      ]
+    },
+    {
+      "gruppe": "Mat 4 Eeër: ca. 32 Wäffelcher",
+      "liste": [
+        "4 Eeër",
+        "170 g Zocker",
+        "170 g Botter",
+        "170 g Miel",
+        "2 Prise Salz"
+      ]
+    },
+    {
+      "gruppe": "Mat 6 Eeër: ca. 48 Wäffelcher",
+      "liste": [
+        "6 Eeër",
+        "255 g Zocker",
+        "255 g Botter",
+        "255 g Miel",
+        "3 Prise Salz"
+      ]
+    },
+    {
+      "gruppe": "Mat 8 Eeër: ca. 64 Wäffelcher",
+      "liste": [
+        "8 Eeër",
+        "340 g Zocker",
+        "340 g Botter",
+        "340 g Miel",
+        "4 Prise Salz"
+      ]
+    }
+  ],
+  "schritte": [
+    "D'Eeër mam Zocker vermëschen.",
+    "De Botter schmëlzen an ënnerréieren.",
+    "D'Miel an d'Salz bäiginn a réieren, bis den Deeg glat ass.",
+    "Den Deeg 30 Minutte bei Zëmmertemperatur raschte loossen.",
+    "D'Eise virhëtzen a mat Botter aschmieren.",
+    "Ee vollen Téiläffel Deeg an d'Mëtt ginn an d'Eisen zoumaachen.",
+    "Goldgiel baken an ëfters nokucken, well d'Dauer vum Eisen ofhänkt.",
+    "All Wäffelchen direkt mat enger Forschett oprullen, soulaang et nach waarm ass.",
+    "Komplett ofkille loossen."
+  ],
+  "tipps": [
+    "Fir d'Wäffelcher brauch een e ronnt Eise fir dënn Wäffelcher. E belscht Eise mat déiwe Lächer geet net.",
+    "An enger Dous hale se bis zu enger Woch.",
+    "Pro Ee rechent een 42,5 g Zocker, 42,5 g Botter an 42,5 g Miel. Dat gëtt ongeféier 8 Wäffelcher.",
+    "Et gëtt och eng Versioun fir den Thermomix: „Wäffelcher mam Thermomix“."
+  ],
+  "quelle": "https://anneskitchen.lu/recipes/traditional-waffelcher/",
+  "hinzugefuegt": "2026-12-22"
+}

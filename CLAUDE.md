@@ -67,6 +67,12 @@ Pflichtfelder: `titel`, `autor`, `kategorie`, `zutaten`, `schritte`.
 - `schwierigkeit` – `einfach`, `mëttel` oder `schwéier`.
 - `zutaten` – Strings mit Menge vorne („200 g Miel“). Für Abschnitte
   (Deeg / Fëllung …) ein Objekt `{ "gruppe": "…", "liste": [ … ] }`.
+- **Auswahl der Menge** (z. B. 2/4/6/8 Eier): pro Menge ein Gruppen-Objekt mit
+  `"auswiel": "2"`, dazu im Rezept `"auswiel_titel": "Wéi vill Eeër?"`. Die Seite
+  zeigt Knöpfe und nur die gewählte Gruppe; Gruppen ohne `auswiel` bleiben immer
+  sichtbar. Hängt ein Schritt von der Menge ab: in der Gruppe
+  `"werte": {"zait": "3 Minutten"}` und im Schritt `{zait}` schreiben.
+  Beispiel: `rezepte/waffelcher-thermomix.json`. Kein `portionen` setzen.
 - `schritte` – ein String pro Arbeitsschritt, ohne Nummer davor.
 - `hinzugefuegt` – heutiges Datum, `JJJJ-MM-TT`.
 - Unbekannte Felder weglassen statt leer lassen.

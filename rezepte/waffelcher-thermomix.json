@@ -11,48 +11,64 @@
   "beschreibung": "Déi selwecht Wäffelcher wéi am traditionelle Rezept, mee den Deeg gëtt am Thermomix gemaach. Gebak gëtt wéi ëmmer am Eisen.",
   "zutaten": [
     {
-      "gruppe": "Mat 2 Eeër: ca. 16 Wäffelcher",
+      "gruppe": "Gëtt ca. 16 Wäffelcher",
       "liste": [
         "2 Eeër",
         "85 g Zocker",
         "85 g Botter a Stécker",
         "85 g Miel",
         "1 Pris Salz"
-      ]
+      ],
+      "auswiel": "2",
+      "werte": {
+        "zait": "3 Minutten"
+      }
     },
     {
-      "gruppe": "Mat 4 Eeër: ca. 32 Wäffelcher",
+      "gruppe": "Gëtt ca. 32 Wäffelcher",
       "liste": [
         "4 Eeër",
         "170 g Zocker",
         "170 g Botter a Stécker",
         "170 g Miel",
         "2 Prise Salz"
-      ]
+      ],
+      "auswiel": "4",
+      "werte": {
+        "zait": "3 Minutten"
+      }
     },
     {
-      "gruppe": "Mat 6 Eeër: ca. 48 Wäffelcher",
+      "gruppe": "Gëtt ca. 48 Wäffelcher",
       "liste": [
         "6 Eeër",
         "255 g Zocker",
         "255 g Botter a Stécker",
         "255 g Miel",
         "3 Prise Salz"
-      ]
+      ],
+      "auswiel": "6",
+      "werte": {
+        "zait": "5 Minutten"
+      }
     },
     {
-      "gruppe": "Mat 8 Eeër: ca. 64 Wäffelcher",
+      "gruppe": "Gëtt ca. 64 Wäffelcher",
       "liste": [
         "8 Eeër",
         "340 g Zocker",
         "340 g Botter a Stécker",
         "340 g Miel",
         "4 Prise Salz"
-      ]
+      ],
+      "auswiel": "8",
+      "werte": {
+        "zait": "5 Minutten"
+      }
     }
   ],
   "schritte": [
-    "De Botter a Stécker an d'Dëppe ginn a schmëlzen: 3 Minutten / 60 °C / Stuf 2. Bei 6 oder 8 Eeër 5 Minutten. Ëmschëdden an e bëssen ofkille loossen.",
+    "De Botter a Stécker an d'Dëppe ginn a schmëlzen: {zait} / 60 °C / Stuf 2. Ëmschëdden an e bëssen ofkille loossen.",
     "D'Eeër an den Zocker an d'Dëppe ginn a vermëschen: 30 Sekonnen / Stuf 4.",
     "De Botter bäiginn an ënnerréieren: 20 Sekonnen / Stuf 3.",
     "D'Miel an d'Salz bäiginn: 20 Sekonnen / Stuf 4. De Rescht vum Rand no ënnen drécken an nach eng Kéier 10 Sekonnen / Stuf 4.",
@@ -70,5 +86,6 @@
     "Pro Ee rechent een 42,5 g Zocker, 42,5 g Botter an 42,5 g Miel. Dat gëtt ongeféier 8 Wäffelcher."
   ],
   "quelle": "https://anneskitchen.lu/recipes/traditional-waffelcher/",
-  "hinzugefuegt": "2026-12-22"
+  "hinzugefuegt": "2026-12-22",
+  "auswiel_titel": "Wéi vill Eeër?"
 }

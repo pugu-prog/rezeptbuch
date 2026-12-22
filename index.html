@@ -52,6 +52,11 @@ h1 a{text-decoration:none}
 .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
 .box h3{font-size:1.25rem;margin-bottom:10px}
 .box h4{margin:14px 0 4px;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.auswiel{border:0;padding:0;margin:0 0 22px}
+.auswiel legend{padding:0;margin-bottom:8px;font-weight:600}
+.auswiel div{display:flex;flex-wrap:wrap;gap:8px}
+.auswiel .chip{min-width:56px;min-height:44px;padding:8px 18px;font-size:1.05rem;font-weight:600}
+.auswiel .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .ing{list-style:none;padding:0;margin:0}
 .ing li{padding:6px 0;border-bottom:1px dashed var(--line);display:flex;gap:10px;align-items:baseline;cursor:pointer}
 .ing li:last-child{border-bottom:0}
@@ -90,7 +95,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:3
 .faq{margin-top:26px}.faq h3{font-size:1.2rem;margin-bottom:8px}.faq p{margin:6px 0 12px}
 footer{color:var(--muted);font-size:.85rem;padding:20px 0 40px;border-top:1px solid var(--line)}
 @media print{
-  header .controls,.nav,.chips,.back,.actions,footer{display:none}
+  header .controls,.auswiel,.nav,.chips,.back,.actions,footer{display:none}
   body{background:#fff;color:#000}.box{border:0;padding:0}
 }
 </style>
@@ -237,6 +242,26 @@ function zutatenHtml(z){
   return html + (offen ? `</ul>` : "");
 }
 
+// Auswiel (z. B. 2/4/6/8 Eeër): Gruppe mat "auswiel" ginn nëmme gewisen, wa se gewielt sinn.
+function auswielWerter(r){ return [...new Set((r.zutaten||[]).filter(x => x.auswiel).map(x => String(x.auswiel)))]; }
+
+function auswielHtml(r){
+  const w = auswielWerter(r);
+  return w.length < 2 ? "" : `<fieldset class="auswiel"><legend>${esc(r.auswiel_titel||"Wéi vill?")}</legend><div>${w.map(x=>`<button type="button" class="chip" data-wiel="${esc(x)}">${esc(x)}</button>`).join("")}</div></fieldset>`;
+}
+
+function auswielSetzen(r, wiel){
+  const passt = (r.zutaten||[]).filter(x => !x.auswiel || String(x.auswiel) === wiel);
+  const werte = Object.assign({}, ...passt.map(x => x.werte||{}));
+  document.getElementById("zutaten").innerHTML = zutatenHtml(passt);
+  document.getElementById("schritte").innerHTML = (r.schritte||[]).map(s => `<li>${esc(s.replace(/\{(\w+)\}/g, (m, k) => werte[k] ?? m))}</li>`).join("");
+  app.querySelectorAll("[data-wiel]").forEach(b => b.setAttribute("aria-pressed", b.dataset.wiel === wiel));
+  app.querySelectorAll(".ing li").forEach(li => li.onclick = e => {
+    const cb = li.querySelector("input"); if(e.target !== cb) cb.checked = !cb.checked;
+    li.classList.toggle("done", cb.checked);
+  });
+}
+
 function detail(slug){
   const r = rezepte.find(x => x.slug === slug);
   if(!r){ app.innerHTML = `<a class="back" href="#/">← All Rezepter</a><p class="empty">Rezept net fonnt.</p>`; return; }
@@ -255,9 +280,10 @@ function detail(slug){
       <div class="meta" style="margin-top:8px">vum <span class="who ${esc(r.autor)}">${esc(r.autor)}</span>${r.hinzugefuegt?` · ${new Date(r.hinzugefuegt).toLocaleDateString("de-LU")}`:""}</div>
       ${r.beschreibung ? `<p class="desc">${esc(r.beschreibung)}</p>` : ""}
       <div class="facts">${facts.map(f=>`<span class="fact">${esc(f)}</span>`).join("")}${herzHtml(r.slug, true)}</div>
+      ${auswielHtml(r)}
       <div class="cols">
-        <div class="box"><h3>Zutaten</h3>${zutatenHtml(r.zutaten||[])}</div>
-        <div class="box"><h3>Preparatioun</h3><ol class="steps">${(r.schritte||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>
+        <div class="box"><h3>Zutaten</h3><div id="zutaten"></div></div>
+        <div class="box"><h3>Preparatioun</h3><ol class="steps" id="schritte"></ol></div>
       </div>
       ${tippsHtml(r.tipps)}
       ${r.quelle ? `<p class="meta" style="margin-top:14px">Quell: ${/^https?:/.test(r.quelle) ? `<a href="${esc(r.quelle)}" target="_blank" rel="noopener">${esc(r.quelle)}</a>` : esc(r.quelle)}</p>` : ""}
@@ -271,10 +297,8 @@ function detail(slug){
       <div class="actions"><button class="btn" onclick="print()">Drécken</button></div>
     </article>`;
   herzUpdate();
-  app.querySelectorAll(".ing li").forEach(li => li.onclick = e => {
-    const cb = li.querySelector("input"); if(e.target !== cb) cb.checked = !cb.checked;
-    li.classList.toggle("done", cb.checked);
-  });
+  auswielSetzen(r, auswielWerter(r)[0]);
+  app.querySelectorAll("[data-wiel]").forEach(b => b.onclick = () => auswielSetzen(r, b.dataset.wiel));
 }
 
 const KORREKTUR_SAIT = "https://claude.ai/code?repositories=" + encodeURIComponent("pugu-prog/rezeptbuch") +

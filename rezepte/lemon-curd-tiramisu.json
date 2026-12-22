@@ -2,7 +2,6 @@
   "titel": "Lemon-Curd-Tiramisu",
   "autor": "Guy",
   "kategorie": "Dessert",
-  "portionen": 16,
   "tags": [
     "Thermomix",
     "Zitroun",
@@ -20,22 +19,6 @@
       ]
     },
     {
-      "gruppe": "Tiramisu fir 16 Persounen",
-      "liste": [
-        "2 Bio-Zitrounen",
-        "80 g Waasser",
-        "100 g Zocker (60 g fir de Sirop, 40 g fir d'Crème)",
-        "340 g Boudoiren",
-        "400 g kale Ram (30–40 %)",
-        "500 g wäisse Kéis (20 %)",
-        "40 g Vanillzocker",
-        "200 g Naturjughurt",
-        "400 g Lemon Curd (vun uewen)",
-        "250 g Hammbieren",
-        "40 g gehackte Pistaschen"
-      ]
-    },
-    {
       "gruppe": "Tiramisu fir 8 Persounen",
       "liste": [
         "1 Bio-Zitroun",
@@ -49,7 +32,33 @@
         "200 g Lemon Curd (vun uewen)",
         "125 g Hammbieren",
         "20 g gehackte Pistaschen"
-      ]
+      ],
+      "auswiel": "8",
+      "werte": {
+        "jus": "50 g",
+        "zocker": "30 g"
+      }
+    },
+    {
+      "gruppe": "Tiramisu fir 16 Persounen",
+      "liste": [
+        "2 Bio-Zitrounen",
+        "80 g Waasser",
+        "100 g Zocker (60 g fir de Sirop, 40 g fir d'Crème)",
+        "340 g Boudoiren",
+        "400 g kale Ram (30–40 %)",
+        "500 g wäisse Kéis (20 %)",
+        "40 g Vanillzocker",
+        "200 g Naturjughurt",
+        "400 g Lemon Curd (vun uewen)",
+        "250 g Hammbieren",
+        "40 g gehackte Pistaschen"
+      ],
+      "auswiel": "16",
+      "werte": {
+        "jus": "100 g",
+        "zocker": "60 g"
+      }
     }
   ],
   "schritte": [
@@ -59,7 +68,7 @@
     "Lemon Curd: Botter, Eeër a Jus bäiginn an ouni Miessbecher kachen: 20 Minutten / 90 °C / Stuf 2.",
     "Lemon Curd: de Miessbecher nees drop maachen a glat mixen: 25 Sekonnen / Stuf 6.",
     "Lemon Curd: direkt a waarm ausgespullte Glieser fëllen, zoumaachen an ofkille loossen.",
-    "Sirop: d'Schuel vun den Tiramisu-Zitroune kleng raffen an d'Zitrounen ausdrécken. 100 g Jus mam Waasser a 60 g Zocker vermëschen: 8 Sekonnen / Stuf 6. Ëmschëdden. (Fir 8 Persounen: 50 g Jus an 30 g Zocker.)",
+    "Sirop: d'Schuel vun den Tiramisu-Zitroune kleng raffen an d'Zitrounen ausdrécken. {jus} Jus mam Waasser a {zocker} Zocker vermëschen: 8 Sekonnen / Stuf 6. Ëmschëdden.",
     "D'Form mat der Hallschent vun de Boudoire beleeën, déi gezockert Säit no ënnen. D'Hallschent vum Sirop driwwer dropleeën.",
     "De Réier-Opsaz asetzen an déi kal Ram op Stuf 3 ouni Zäit schloen, bis se fest ass. Dobäi nokucken. Den Opsaz eraushuelen an d'Ram ëmschëdden.",
     "Wäisse Kéis, Jughurt, de Rescht vum Jus, d'Zitrouneschuel, de Rescht vum Zocker an de Vanillzocker vermëschen: 10 Sekonnen / Stuf 4.",
@@ -75,5 +84,6 @@
     "Lemon Curd ouni Thermomix: Zocker a geraffte Schuel vermëschen, mat Jus, Botter an Eeër iwwer waarmem Waasser réieren, bis d'Crème déck gëtt. Net kache loossen."
   ],
   "quelle": "No zwee Rezepter op Cookidoo: Lemon-Curd-Tiramisu (r343114) a Lemon Curd (r437891)",
-  "hinzugefuegt": "2026-12-22"
+  "hinzugefuegt": "2026-12-22",
+  "auswiel_titel": "Fir wéi vill Persounen?"
 }

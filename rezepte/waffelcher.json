@@ -10,44 +10,48 @@
   "beschreibung": "Dënn, knuspreg Wäffelcher mat vill Botter, déi waarm opgerullt ginn. D'Quantitéite stinn hei fir 2, 4, 6 an 8 Eeër.",
   "zutaten": [
     {
-      "gruppe": "Mat 2 Eeër: ca. 16 Wäffelcher",
+      "gruppe": "Gëtt ca. 16 Wäffelcher",
       "liste": [
         "2 Eeër",
         "85 g Zocker",
         "85 g Botter",
         "85 g Miel",
         "1 Pris Salz"
-      ]
+      ],
+      "auswiel": "2"
     },
     {
-      "gruppe": "Mat 4 Eeër: ca. 32 Wäffelcher",
+      "gruppe": "Gëtt ca. 32 Wäffelcher",
       "liste": [
         "4 Eeër",
         "170 g Zocker",
         "170 g Botter",
         "170 g Miel",
         "2 Prise Salz"
-      ]
+      ],
+      "auswiel": "4"
     },
     {
-      "gruppe": "Mat 6 Eeër: ca. 48 Wäffelcher",
+      "gruppe": "Gëtt ca. 48 Wäffelcher",
       "liste": [
         "6 Eeër",
         "255 g Zocker",
         "255 g Botter",
         "255 g Miel",
         "3 Prise Salz"
-      ]
+      ],
+      "auswiel": "6"
     },
     {
-      "gruppe": "Mat 8 Eeër: ca. 64 Wäffelcher",
+      "gruppe": "Gëtt ca. 64 Wäffelcher",
       "liste": [
         "8 Eeër",
         "340 g Zocker",
         "340 g Botter",
         "340 g Miel",
         "4 Prise Salz"
-      ]
+      ],
+      "auswiel": "8"
     }
   ],
   "schritte": [
@@ -68,5 +72,6 @@
     "Et gëtt och eng Versioun fir den Thermomix: „Wäffelcher mam Thermomix“."
   ],
   "quelle": "https://anneskitchen.lu/recipes/traditional-waffelcher/",
-  "hinzugefuegt": "2026-12-22"
+  "hinzugefuegt": "2026-12-22",
+  "auswiel_titel": "Wéi vill Eeër?"
 }
